@@ -161,11 +161,9 @@
       display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;
       background:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:36px;
     }
-    .team .mono-avatar{
-      width:96px;height:96px;border-radius:20px;display:grid;place-items:center;
-      background:linear-gradient(160deg, var(--ink-3), var(--ink-2));
+    .team .avatar{
+      width:112px;height:112px;border-radius:22px;display:block;object-fit:cover;
       border:1px solid rgba(53,201,229,.35);
-      font-family:'Space Grotesk',sans-serif;font-size:34px;font-weight:600;color:var(--signal);
       box-shadow:0 0 40px rgba(53,201,229,.12);
     }
     .team h3{font-size:26px;margin-bottom:4px}
@@ -296,7 +294,7 @@
           <h2>Equipo</h2>
         </div>
         <div class="profile">
-          <div class="mono-avatar">FG</div>
+          <img class="avatar" src="assets/fernando.webp" alt="Fernando González Cortés" width="112" height="112">
           <div>
             <h3>Fernando González Cortés</h3>
             <div class="role">Fundador · Ingeniero de software</div>
