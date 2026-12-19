@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Asíntota">
+  <rect width="128" height="128" rx="30" fill="#0B0F14"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M32 104 C48 104 64 90 72 64 C76 49 78.6 36 80.2 25" stroke="#F4F6F8" stroke-width="7"/>
+    <line x1="90" y1="23" x2="90" y2="105" stroke="#35C9E5" stroke-width="7"/>
+  </g>
+</svg>
