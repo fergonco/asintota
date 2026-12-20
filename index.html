@@ -61,7 +61,8 @@
     .btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 38px rgba(53,201,229,.45)}
     .btn-ghost{border:1px solid var(--line);color:var(--paper)}
     .btn-ghost:hover{border-color:var(--signal);color:var(--signal)}
-    .nav .links a.btn{font-size:14px}
+    .nav .links a.btn{font-size:14px;color:#04222b}
+    .nav .links a.btn:hover{color:#04222b}
 
     /* ---------- HERO ---------- */
     .hero{position:relative;padding:72px 0 96px}
@@ -150,6 +151,8 @@
     }
     .contact .ways a:hover{border-color:var(--signal);background:rgba(53,201,229,.07)}
     .contact .ways span.k{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--graphite);text-transform:uppercase;letter-spacing:.1em}
+    .contact .legal-note{font-size:12px;color:var(--graphite);margin-top:18px;max-width:none}
+    .contact .legal-note a{color:var(--muted);text-decoration:underline}
 
     /* ---------- FOOTER ---------- */
     footer{border-top:1px solid var(--line);padding:38px 0;color:var(--graphite);font-size:13px}
@@ -172,6 +175,15 @@
     .team .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
     .team .facts span{font-size:13px;color:var(--paper);background:rgba(244,246,248,.05);border:1px solid var(--line);padding:7px 13px;border-radius:999px}
 
+    /* ---------- AUDIT POINT ---------- */
+    .audit-point{
+      margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:28px;
+      background:linear-gradient(160deg,var(--ink-3),var(--ink-2));
+      border:1px solid var(--line);border-radius:18px;padding:28px 30px;
+    }
+    .audit-point h3{font-size:22px;margin:10px 0 8px}
+    .audit-point p{color:var(--muted);font-size:15px;max-width:66ch}
+
     /* ---------- RESPONSIVE ---------- */
     @media(max-width:900px){
       .hero-grid{grid-template-columns:1fr;gap:44px}
@@ -179,6 +191,7 @@
       .pillars{grid-template-columns:1fr}
       .team .profile{grid-template-columns:1fr;padding:28px}
       .contact .box{grid-template-columns:1fr;padding:38px 28px}
+      .audit-point{flex-direction:column;align-items:flex-start}
       .nav .links{display:none}
       .quote{padding:64px 0}
     }
@@ -199,6 +212,7 @@
       </a>
       <nav class="links">
         <a href="#servicios">Servicios</a>
+        <a href="#auditoria">Auditoría</a>
         <a href="#equipo">Equipo</a>
         <a href="#contacto" class="btn btn-primary">Hablemos</a>
       </nav>
@@ -258,6 +272,7 @@
       <div class="wrap">
         <div class="sec-head">
           <h2>Tres formas de trabajar juntos.</h2>
+          <p>El coste y el tiempo de desarrollo están siempre acotados y bajo control. Puedes cambiar de proveedor en cualquier momento.</p>
         </div>
         <div class="pillars">
           <article class="card" id="acompanado">
@@ -282,6 +297,37 @@
       </div>
     </section>
 
+    <!-- AUDIT -->
+    <section id="auditoria">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Auditoría</h2>
+          <p>¿Qué software está frenando tu empresa?</p>
+        </div>
+        <div class="pillars">
+          <article class="card">
+            <div class="num">01</div>
+            <h3>Visita a la empresa</h3>
+            <p>Revisamos tus procesos más dolorosos: detectamos software antiguo que da problemas, dónde se pierde tiempo y qué se puede mejorar.</p>
+          </article>
+          <article class="card">
+            <div class="num">02</div>
+            <h3>Informe al día siguiente</h3>
+            <p>El informe recoge una estrategia IT completa: puntos fuertes, aspectos a mejorar y propuestas concretas para llevarlo a cabo.</p>
+          </article>
+          <article class="card">
+            <div class="num">03</div>
+            <h3>Desarrollo asistido con IA</h3>
+            <p>El equipo de tu empresa construye su propio software con recursos propios y la asistencia de Asíntota.</p>
+          </article>
+        </div>
+        <div class="audit-point">
+          <p>El importe de la auditoría se descuenta de cualquier servicio contratado. Obtén un informe con tu estrategia IT sin compromiso.</p>
+          <a href="#contacto" class="btn btn-primary">Hablemos →</a>
+        </div>
+      </div>
+    </section>
+
     <!-- TEAM -->
     <section id="equipo" class="team">
       <div class="wrap">
@@ -293,7 +339,7 @@
           <div>
             <h3>Fernando González Cortés</h3>
             <div class="role">Ingeniero de software</div>
-            <p>Más de 25 años construyendo software. He trabajado en startups y empresas de toda Europa —de una fintech sueca a una nube francesa, pasando por una empresa alemana de agronomía— además de proyectos con la FAO/ONU en Latinoamérica. Esa experiencia internacional es lo que hoy pongo a tu servicio: criterio para resolver lo difícil y autonomía para llevar un proyecto de la idea a producción.</p>
+            <p>Más de 25 años construyendo software. He trabajado en startups y empresas de toda Europa —de una fintech sueca a una cloud francesa, pasando por una empresa alemana de agronomía— además de proyectos con la FAO/ONU en Latinoamérica. Esa experiencia es lo que hoy pongo a tu servicio: criterio para resolver lo difícil y autonomía para llevar un proyecto de la idea a producción.</p>
             <div class="facts">
               <span>25 años de experiencia</span>
               <span>Startups en Suecia, Francia, Alemania y España</span>
@@ -312,8 +358,7 @@
           <div>
             <p class="eyebrow">Contacto</p>
             <h2>¿Hablamos de tu proyecto?</h2>
-            <p>Cuéntame qué tienes entre manos.</p>
-            <a href="mailto:fernando@asintota.es" class="btn btn-primary">fernando@asintota.es →</a>
+            <p>Cuéntame qué tienes entre manos. Trabajo en Valencia y alrededores.</p>
           </div>
           <div class="ways">
             <a href="mailto:fernando@asintota.es">
@@ -322,10 +367,11 @@
             </a>
             <a href="https://wa.me/34679669957" target="_blank" rel="noopener">
               <span class="k">WhatsApp</span>
-              679 669 957
+              +34 679 669 957
             </a>
           </div>
         </div>
+        <p class="legal-note">Al contactarnos por email o WhatsApp nos facilitas tus datos personales (nombre, empresa, teléfono y consulta) para responder a tu solicitud y, si procede, preparar una propuesta. Puedes consultar cómo los tratamos y cómo ejercer tus derechos en la <a href="privacidad.html">Política de privacidad</a>. Si no quieres recibir más comunicaciones nuestras, dínoslo y te daremos de baja.</p>
       </div>
     </section>
   </main>
@@ -341,7 +387,7 @@
           <text x="56" y="37" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" font-weight="600" fill="#8A93A0">asíntota<tspan fill="#35C9E5">.</tspan></text>
         </svg>
       </div>
-      <div>© <span id="year"></span> Asíntota</div>
+      <div>© <span id="year"></span> Asíntota · <a href="privacidad.html" style="color:var(--muted)">Privacidad</a></div>
     </div>
   </footer>
 
